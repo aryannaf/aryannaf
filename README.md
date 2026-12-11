@@ -1,8 +1,4 @@
 <h1 align="center">Hi 👋, I'm Aryanna</h1>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/aryannafarhadi" target="blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="linkedin.com/in/aryannafarhadi" /></a>
-</p>
 
 <h3 align="left">Languages and Tools:</h3>
 
